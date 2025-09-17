@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uttarakhandi Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Uttarakhandi Food</h1>
+    <p>Taste of the Hills</p>
+    <button class="login-btn" onclick="openLogin()">Login / Signup</button>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero" id="home">
+    <h2>Fresh, Authentic Uttarakhandi Dishes</h2>
+  </div>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container" id="menuContainer">
+      <!-- JS will insert products here -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We bring the authentic taste of Uttarakhand to your doorstep.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Phone: +91 9876543210</p>
+    <p>Email: info@uttarakhandifood.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Uttarakhandi Food Delivery. All Rights Reserved.
+  </footer>
+
+  <!-- Cart Button -->
+  <button class="cart-button" onclick="openCart()">Cart (<span id="cartCount">0</span>)</button>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <span class="close-btn" onclick="closeCart()">&times;</span>
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <p>Total: ₹<span id="cartTotal">0</span></p>
+      <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="login-modal" id="loginModal">
+    <div class="login-content">
+      <span class="close-btn" onclick="closeLogin()">&times;</span>
+      <h3>Login / Signup</h3>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
